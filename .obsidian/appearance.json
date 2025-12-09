@@ -1,0 +1,9 @@
+{
+  "enabledCssSnippets": [
+    "habit-buttons",
+    "habit-tracker-style",
+    "visual-dashboard"
+  ],
+  "nativeMenus": false,
+  "baseFontSizeAction": false
+}

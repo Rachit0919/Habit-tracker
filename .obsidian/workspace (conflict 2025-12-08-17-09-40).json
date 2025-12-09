@@ -1,0 +1,250 @@
+{
+  "main": {
+    "id": "a94914064654513b",
+    "type": "split",
+    "children": [
+      {
+        "id": "07913e495a88607c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "def8fa31b16d02cf",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "98c9bc3589b5ad13",
+    "type": "split",
+    "children": [
+      {
+        "id": "0cc0d8bd33b03865",
+        "type": "tabs",
+        "dimension": 76.37867647058823,
+        "children": [
+          {
+            "id": "f06bf51ecefb4ab8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "af013d921a55e31f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "eeb41f962b6a95a8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "bd8dc1568441bb08",
+        "type": "tabs",
+        "dimension": 23.621323529411764,
+        "children": [
+          {
+            "id": "fa0cc1cf84774968",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b46b7e9be8cf1fdf",
+    "type": "split",
+    "children": [
+      {
+        "id": "56ce2aa332ed002c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dbc052e19f2b3f83",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "4637826569cd2b9f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "7f49b71cb353b66f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "57e6d67ee2c3a665",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "615449e82b377754",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          },
+          {
+            "id": "0e9e0f212f74ff3c",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "f06bf51ecefb4ab8",
+  "lastOpenFiles": [
+    "Untitled.canvas",
+    "Dashboards/Visual Analytics.md",
+    "Dashboards/Today's Schedule.md",
+    "Dashboards/Today.md",
+    "Dashboards/Monthy Summary.md",
+    "Dashboards/Live Charts.md",
+    "Dashboards/Charts.md",
+    "Activities/Study Session.md",
+    "Activities/Piano Practice.md",
+    "Dashboards/Weekly Summary.md",
+    "Activities/Make Bed.md",
+    "Activities/Gym Workout.md",
+    "1.md",
+    "4.md",
+    "3.md",
+    "2.md",
+    "0.md",
+    "2025-12-07.md",
+    "2025-12-08.md",
+    "habit-tracker-style.css.md",
+    "habit-tracker-style.css",
+    "Dashboards/Monthly Summary.md",
+    "Activities/Take Vitamin.md",
+    "Scripts/timers.js",
+    "Scripts/timers.md",
+    "Scripts/obsidian-timers.js",
+    "habit-buttons.css.md",
+    "habit-buttons.css",
+    "Scripts/obsidian-timers.md",
+    "Scripts/timerFunctions.md",
+    "Scripts/timerFunctions.js",
+    "Scripts",
+    "Habit-Tracker-Export-2025-12-07T11-18-32.csv",
+    "Habit-Tracker-Export-2025-12-07T11-18-27.csv",
+    "Habit-Tracker-Export-2025-12-07T11-18-23.csv",
+    "Habit-Tracker-Export-2025-12-07T09-01-47.csv"
+  ]
+}

@@ -1,0 +1,276 @@
+/* Visual Dashboard - Complete Styling */
+
+.visual-dashboard {
+    background: #1a1a1a !important;
+    color: #ffffff !important;
+    padding: 20px;
+}
+
+.dashboard-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.dashboard-header button {
+    background: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dashboard-header button:hover {
+    background: #2a2a2a;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 280px 1fr 1fr;
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: #242424;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.activity-card {
+    grid-row: span 2;
+}
+
+.dashboard-card h2 {
+    font-size: 18px;
+    margin: 0 0 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-card h3 {
+    font-size: 16px;
+    margin: 20px 0 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.time-total, .streak-value {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.count-badge {
+    background: #333;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Activity List */
+.activity-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #333;
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.activity-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #2a2a2a;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.activity-item:hover {
+    background: #2a2a2a;
+    padding-left: 8px;
+    padding-right: 8px;
+    margin-left: -8px;
+    margin-right: -8px;
+    border-radius: 6px;
+}
+
+.activity-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.activity-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.activity-time {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* Checklist */
+.checklist-item, .co-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    cursor: pointer;
+}
+
+.checkbox, .co-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #444;
+    border-radius: 50%;
+}
+
+.checklist-count, .co-days {
+    margin-left: auto;
+    color: #888;
+    font-size: 13px;
+}
+
+.divider {
+    height: 1px;
+    background: #333;
+    margin: 20px 0;
+}
+
+/* Streak Card */
+.streak-tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.streak-tabs .tab {
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #888;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -11px;
+}
+
+.streak-tabs .tab.active {
+    color: #fff;
+    border-bottom-color: #6366f1;
+}
+
+.streak-section {
+    margin: 20px 0;
+    padding: 15px;
+    background: #2a2a2a;
+    border-radius: 8px;
+}
+
+.streak-label {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.co-checklist {
+    margin-top: 20px;
+}
+
+/* Charts */
+.bar-chart-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 150px;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.bar-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+}
+
+.bar {
+    width: 100%;
+    background: linear-gradient(to top, #6366f1, #8b5cf6);
+    border-radius: 4px 4px 0 0;
+}
+
+.bar-label {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* Pie Legend */
+#va-pie-svg {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#va-pie-legend {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.legend-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+.legend-label {
+    flex: 1;
+}
+
+.legend-value {
+    color: #888;
+    font-weight: 600;
+}
+
+/* SVG Containers */
+#va-calendar-svg {
+    margin: 15px 0;
+}
+
+#va-calendar-svg svg {
+    width: 100%;
+    height: auto;
+}

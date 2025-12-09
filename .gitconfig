@@ -1,0 +1,25 @@
+# Obsidian workspace settings (personal layout)
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Cache files
+.obsidian/cache
+
+# Plugins (uncomment if you want others to reinstall plugins themselves)
+# .obsidian/plugins/
+
+# Personal/private notes (add your private folder names)
+# Personal/
+# Private/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node modules if you're using any
+node_modules/
+
+# Environment variables or sensitive data
+.env
